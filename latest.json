@@ -1,4 +1,4 @@
-{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.5","versionCode":6,
- "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.5-release.apk",
- "size":152635,"sha256":"f6083e5049eaed9f66c569dfc28557fdde6109063fbccdc70931ade02768380d","date":"2026-12-11",
- "notes":"Neu: Angebots-Baukasten. Artikel aus dem Inventar oder Pakete (Kaffeetafel, Grillfest, Empfang & Bar) ins Angebot übernehmen – Mengen passen sich der Gästezahl an, Summe wird automatisch berechnet. Der Kunde bekommt eine Angebotstabelle im Design der Seite. Eigene Pakete speichern."}
+{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.6","versionCode":7,
+ "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.6-release.apk",
+ "size":156731,"sha256":"1e8d92bc1dd4a8bf8e28c8830d5bdd8f9406e993cf6041d84493022c0d561437","date":"2026-12-11",
+ "notes":"Neu: KI-Entwurf. Zu jeder neuen Anfrage schreibt eine KI einen Antwort-Entwurf mit passenden Artikeln, Mengen und Text. Du prüfst, ergänzt Preise und sendest – nichts geht automatisch raus."}
