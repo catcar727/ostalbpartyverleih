@@ -1,4 +1,4 @@
-{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.3","versionCode":4,
- "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.3-release.apk",
- "size":148539,"sha256":"cd37c32b0f49284b73d6d93e49091256a314e70447660e700db058952ebebb13","date":"2026-12-10",
- "notes":"Neu: Galerie. Bilder vom Handy hochladen, sortieren, beschriften und ein- oder ausblenden – sie erscheinen direkt auf ostalbpartyverleih.de."}
+{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.4","versionCode":5,
+ "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.4-release.apk",
+ "size":152635,"sha256":"5078897fbf030bde83d42d96850be494d4256132baf5bfa35e6bfa872c1e694d","date":"2026-12-10",
+ "notes":"Neu: Anfragen. Alle Anfragen von der Webseite an einem Ort und Antworten mit Vorlagen (Angebot, Termin, Rückfrage, Absage) im schwarz-goldenen Design der Seite. Nutzerverwaltung jetzt unter Einstellungen."}
