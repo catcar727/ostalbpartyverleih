@@ -1,4 +1,4 @@
-{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.7","versionCode":8,
- "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.7-release.apk",
- "size":156731,"sha256":"87fed762a1664c378e21da829c70a328ddb0cbd7c4a1f1c5b34f5369134ebeea","date":"2026-12-11",
- "notes":"Neu: Galerie mit Kategorien. Bilder Kategorien wie Hochzeit oder Ausstattung zuordnen – Vorschläge antippen oder eigene anlegen. Auf der Webseite filtern Besucher die Galerie nach Kategorie."}
+{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.8","versionCode":9,
+ "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.8-release.apk",
+ "size":156731,"sha256":"04d473d158e8de900a9097c07f0714c9df79db4e7f2e2493734a0c257a1c61e8","date":"2026-12-11",
+ "notes":"Eigene Galerie-Kategorien: mit „+ Kategorie“ anlegen, unter „Bearbeiten“ umbenennen oder löschen. Alle Kategorien sind jetzt auf einen Blick sichtbar."}
