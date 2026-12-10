@@ -1,4 +1,4 @@
-{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.6","versionCode":7,
- "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.6-release.apk",
- "size":156731,"sha256":"1e8d92bc1dd4a8bf8e28c8830d5bdd8f9406e993cf6041d84493022c0d561437","date":"2026-12-11",
- "notes":"Neu: KI-Entwurf. Zu jeder neuen Anfrage schreibt eine KI einen Antwort-Entwurf mit passenden Artikeln, Mengen und Text. Du prüfst, ergänzt Preise und sendest – nichts geht automatisch raus."}
+{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.7","versionCode":8,
+ "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.7-release.apk",
+ "size":156731,"sha256":"87fed762a1664c378e21da829c70a328ddb0cbd7c4a1f1c5b34f5369134ebeea","date":"2026-12-11",
+ "notes":"Neu: Galerie mit Kategorien. Bilder Kategorien wie Hochzeit oder Ausstattung zuordnen – Vorschläge antippen oder eigene anlegen. Auf der Webseite filtern Besucher die Galerie nach Kategorie."}
