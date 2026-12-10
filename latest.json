@@ -1,4 +1,4 @@
-{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.4","versionCode":5,
- "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.4-release.apk",
- "size":152635,"sha256":"5078897fbf030bde83d42d96850be494d4256132baf5bfa35e6bfa872c1e694d","date":"2026-12-10",
- "notes":"Neu: Anfragen. Alle Anfragen von der Webseite an einem Ort und Antworten mit Vorlagen (Angebot, Termin, Rückfrage, Absage) im schwarz-goldenen Design der Seite. Nutzerverwaltung jetzt unter Einstellungen."}
+{"app":"OstalbPartyverleih.de","package":"de.hitzler.verleihwerk","version":"1.5","versionCode":6,
+ "url":"https://raw.githubusercontent.com/catcar727/ostalbpartyverleih/main/apk/ostalbpartyverleih-1.5-release.apk",
+ "size":152635,"sha256":"f6083e5049eaed9f66c569dfc28557fdde6109063fbccdc70931ade02768380d","date":"2026-12-11",
+ "notes":"Neu: Angebots-Baukasten. Artikel aus dem Inventar oder Pakete (Kaffeetafel, Grillfest, Empfang & Bar) ins Angebot übernehmen – Mengen passen sich der Gästezahl an, Summe wird automatisch berechnet. Der Kunde bekommt eine Angebotstabelle im Design der Seite. Eigene Pakete speichern."}
