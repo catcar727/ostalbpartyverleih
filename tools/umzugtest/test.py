@@ -38,7 +38,8 @@ STAND = "JSON.stringify({cfg:LS.get('cfg'),me:LS.get('me'),cache:LS.get('cache')
 
 adb('root'); time.sleep(3); adb('wait-for-device'); print('API', sh('getprop ro.build.version.sdk').strip())
 sh('svc wifi disable'); sh('svc data disable'); time.sleep(4); sh('logcat -c')
-install('alt'); print(version()); p = start(); zu(p)
+install('alt'); print(version()); sh(f'pm grant {A} android.permission.POST_NOTIFICATIONS')  # sonst liegt die Rückfrage der alten App über dem nächsten Start
+p = start(); print('WebView', p.js('navigator.userAgent')); zu(p)
 ok('alt: ohne Anmeldung kommt die Anmeldeseite', p.js("!$('#auth').hidden") is True)
 p.js("""(()=>{const u={id:'00000000-0000-4000-8000-000000000001',aud:'authenticated',email:'test@example.invalid',app_metadata:{},user_metadata:{},created_at:'2026-01-01T00:00:00Z'};
 const b=o=>btoa(JSON.stringify(o)).replace(/=/g,'').replace(/\\+/g,'-').replace(/\\//g,'_'),x=Math.floor(Date.now()/1000)+864000;
