@@ -36,10 +36,11 @@ jobs:
     needs: bauen
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    # Ab API 31: Auf dem API-30-Bild ist die WebView (83) zu alt für supabase.js, dort läuft auch die alte 1.8 nicht.
     strategy:
       fail-fast: false
       matrix:
-        api: ['30', '31', '33', '35', '36', '37.0']
+        api: ['31', '33', '35', '36', '37.0']
     steps:
       - uses: actions/checkout@v5
       - uses: actions/download-artifact@v4
