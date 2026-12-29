@@ -1,0 +1,17 @@
+version: 2.12.1
+apkFileName: ostalbpartyverleih-1.8-release.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 37
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 9
+  versionName: 1.8
+doNotCompress:
+- arsc
+- assets/manrope-latin-ext-wght-normal.woff2
+- assets/manrope-latin-wght-normal.woff2

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>OstalbPartyverleih.de</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<!-- Start-Animation: Zelt zeichnet sich, Fähnchen leuchtet auf -->
+<div id="splash">
+  <svg class="splash-logo" viewBox="0 0 120 120" aria-hidden="true">
+    <path class="t" pathLength="100" d="M16 96L60 22L104 96ZM60 22V96M44 96L60 70L76 96"/>
+    <circle class="w" cx="60" cy="16" r="9"/><circle class="w w2" cx="60" cy="16" r="9"/>
+    <circle class="d" cx="60" cy="16" r="4.2" style="fill:#e8b04b"/>
+  </svg>
+  <div class="splash-name">OstalbPartyverleih.de<sup class="vlabel"></sup></div>
+</div>
+
+<!-- Anmeldung -->
+<div id="auth" hidden>
+  <svg class="logo" viewBox="0 0 120 120" aria-hidden="true"><path d="M16 96L60 22L104 96ZM60 22V96M44 96L60 70L76 96"/><circle class="fa" cx="60" cy="16" r="4.5"/></svg>
+  <div id="aView"></div>
+</div>
+
+<header id="top">
+  <div class="brand">OstalbPartyverleih.de<sup class="vlabel"></sup></div>
+  <button class="ring-btn" id="addBtn" aria-label="Neuer Artikel"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+</header>
+
+<main>
+  <!-- ===== INVENTAR ===== -->
+  <section id="v-inv" class="view active">
+    <div class="hero">
+      <svg id="zelti" viewBox="0 0 120 120" aria-label="Zelti">
+        <g class="body">
+          <path class="tent" d="M16 96L60 22L104 96Z"/>
+          <circle class="flag" cx="60" cy="14" r="5"/>
+          <ellipse class="eye" cx="49" cy="66" rx="3.6" ry="4.6"/><ellipse class="eye" cx="71" cy="66" rx="3.6" ry="4.6"/>
+          <path class="happy" d="M43 68q6-8 12 0M65 68q6-8 12 0"/>
+          <path class="lid" d="M44 67h10M66 67h10"/>
+          <path class="mouth" d="M53 81q7 5 14 0"/>
+          <text class="zz" x="94" y="30">z</text>
+        </g>
+      </svg>
+      <div><div class="say-t" id="sayT">—</div><div class="say-s" id="sayS"></div></div>
+    </div>
+    <div id="bubble"></div>
+    <input id="search" type="search" placeholder="Artikel suchen" autocomplete="off">
+    <div class="chips row" id="kats"></div>
+    <div class="chips row" id="filters" style="margin-top:0"></div>
+    <div class="count" id="count"></div>
+    <div id="list"></div>
+  </section>
+
+  <!-- ===== ANFRAGEN ===== -->
+  <section id="v-anf" class="view">
+    <div class="page-t">Anfragen</div>
+    <div class="chips row" id="anfFilt" style="margin-top:-8px"></div>
+    <button class="btn wide" id="anfNew" hidden style="margin:4px 0 8px">Neue Mail schreiben</button>
+    <div id="anfList"></div>
+  </section>
+
+  <!-- ===== GALERIE ===== -->
+  <section id="v-gal" class="view">
+    <div class="page-t">Galerie</div>
+    <div class="say-s" style="margin:-12px 0 14px">Diese Bilder erscheinen auf ostalbpartyverleih.de unter „Galerie“.</div>
+    <div class="chips" id="galFilt" style="margin-top:-6px"></div>
+    <button class="btn solid wide" id="galAdd" hidden>Bilder hinzufügen</button>
+    <div class="count" id="galCount"></div>
+    <div id="galList"></div>
+  </section>
+
+  <!-- ===== NUTZER (nur Admin) ===== -->
+  <section id="v-usr" class="view">
+    <div class="page-t">Nutzer</div>
+    <div class="say-s" style="margin:-12px 0 14px">Neue Personen registrieren sich selbst in OstalbPartyverleih.de oder unter ostalbpartyverleih.de/verwaltung. Hier schaltest du sie frei.</div>
+    <div id="users"></div>
+  </section>
+
+  <!-- ===== EINSTELLUNGEN ===== -->
+  <section id="v-set" class="view">
+    <div class="page-t">Einstellungen</div>
+    <div id="settings"></div>
+  </section>
+</main>
+
+<div id="sheet" class="sheet" hidden><div class="sheet-in"><div class="sheet-h"><b id="sheetTitle"></b><button class="ring-btn small" id="sheetClose" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div><div id="sheetBody"></div></div></div>
+<div id="toast"></div>
+
+<!-- Neuigkeiten / Einführung: Vollbild beim Öffnen -->
+<div id="news" class="overlay" hidden>
+  <div class="news-in">
+    <div class="news-top"><span class="muted" id="newsKicker">Willkommen</span><button class="ring-btn small" id="newsClose" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+    <div class="news-track" id="newsTrack"></div>
+    <div class="news-bottom"><div class="news-dots" id="newsDots"></div><button class="btn solid" id="newsNext">Weiter</button></div>
+  </div>
+</div>
+
+<!-- Feedback -->
+<div id="fb" class="sheet" hidden><div class="sheet-in">
+  <div class="sheet-h"><b>Feedback</b><button class="ring-btn small" id="fbClose" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
+  <div class="fb-l">Worum geht es?</div>
+  <div class="chips" id="fbType"></div>
+  <div class="fb-l">Welcher Bereich?</div>
+  <div class="chips" id="fbArea"></div>
+  <div class="fb-l">Wie gefällt dir OstalbPartyverleih.de?</div>
+  <div class="rate" id="fbRate"></div>
+  <div class="fb-l">Schnellauswahl</div>
+  <div class="chips" id="fbQuick"></div>
+  <div class="fb-l">Deine Nachricht <span class="muted">(optional)</span></div>
+  <textarea id="fbText" rows="3" placeholder="Was ist dir aufgefallen?"></textarea>
+  <label class="set fb-dev"><div class="l">Geräteinfos anhängen<small id="fbDevInfo">App-Version, Android-Version, Gerät</small></div><span class="sw"><input type="checkbox" id="fbDev" checked><span></span></span></label>
+  <button class="btn solid wide" id="fbSend">Per Messenger teilen</button>
+</div></div>
+
+<div id="picker" class="pick" hidden>
+  <div class="pick-h"><input id="pickSearch" type="search" placeholder="Artikel suchen" autocomplete="off"><button class="btn solid" id="pickDone">Fertig</button></div>
+  <div class="muted" style="font-size:12px;margin:6px 0 4px">Antippen fügt hinzu, nochmal antippen erhöht um 1. Mengen änderst du danach im Angebot.</div>
+  <div id="pickList"></div>
+</div>
+
+<input type="file" id="fileIn" accept="image/*" multiple hidden>
+
+<nav id="nav">
+  <button data-v="inv" class="on">Inventar</button>
+  <button data-v="anf" id="navAnf">Anfragen</button>
+  <button data-v="gal">Galerie</button>
+  <button data-v="fb">Feedback</button>
+  <button data-v="set">Einstellungen</button>
+</nav>
+
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
