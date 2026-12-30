@@ -1,0 +1,6 @@
+build/
+werkzeuge/
+*.idsig
+*.jks
+*.keystore
+__pycache__/
