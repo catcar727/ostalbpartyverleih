@@ -33,7 +33,13 @@ def install(f):
     sh('input keyevent HOME'); time.sleep(1)
     r = subprocess.run(['adb', 'install', '-r', f'apks/{f}.apk'], capture_output=True, text=True); ok(f'{f}.apk installiert {r.stderr.strip()[-200:]}', 'Success' in r.stdout)
 def version(): return re.findall(r'version(?:Name|Code)=(\S+)', sh(f'dumpsys package {A}'))
-def zu(p): p.js("closeNews();1"); time.sleep(8)
+def zu(p):
+    """Schließt die Neuigkeiten und wartet, bis Anmeldung oder Bestand da sind. Ohne Netz dauert das je nach Android unterschiedlich lange."""
+    p.js("closeNews();1")
+    for i in range(60):
+        if p.js("!$('#auth').hidden||(!!me&&loaded)") is True: break
+        time.sleep(1)
+    print('  bereit nach', i, 's'); time.sleep(1)
 STAND = "JSON.stringify({cfg:LS.get('cfg'),me:LS.get('me'),cache:LS.get('cache'),low:cfg.lowAt,items:[...items.keys()].sort(),auth:!!localStorage.getItem('sb-eubtpysapaeyiqvhmgqt-auth-token')})"
 
 adb('root'); time.sleep(3); adb('wait-for-device'); print('API', sh('getprop ro.build.version.sdk').strip())
